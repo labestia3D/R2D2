@@ -73,3 +73,14 @@ Visit our website to follow this project and our upcoming autonomous robot assis
 ⸻
 
 Built with curiosity, patience and probably a few failed prints. 😄
+
+## 📸 Build Log #001 — First Golden Prints
+
+Our R2D2 adventure has officially begun!
+
+The Bambu Lab H2D is printing the first golden dome components using Bambu PLA Silk+ Gold.
+
+![First golden prints](Build%20Log%20%23001%20-%20First%20golden%20prints.png)
+
+*The first print in progress at La Bestia 3D.*
+  
