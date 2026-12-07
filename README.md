@@ -1,7 +1,14 @@
 #
 🤖 R2D2 — Building Our Own Astromech Droid
 
-A La Bestia 3D Project
+---
+
+### 🧭 Project Navigation
+
+🏠 [Project Overview](README.md) | 🎮 [CyberBrick Hardware Kit](CYBERBRICK.md)
+
+---
+  A La Bestia 3D Project
 
 Welcome to our R2D2 project!
 
