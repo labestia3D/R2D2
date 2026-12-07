@@ -5,7 +5,8 @@
 
 ### 🧭 Project Navigation
 
-🏠 [Project Overview](README.md) | 🎮 [CyberBrick Hardware Kit](CYBERBRICK.md)
+🏠 [Project Overview](README.md) | 📸 [Build Log](BUILD-LOG.md) | 🎮 [CyberBrick Hardware Kit](CYBERBRICK.md)
+  
 
 ---
   A La Bestia 3D Project
