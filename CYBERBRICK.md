@@ -41,6 +41,20 @@ Hardware installation, photographs and testing results will be added as the proj
 
 Original Build-A-Droid design by **Neebick**, published on MakerWorld under a Creative Commons Attribution-NonCommercial-ShareAlike license.
 
+
+---
+
+## 🔗 Sources & References
+
+- [Bambu Lab — CyberBrick Hardware](https://store.bambulab.com/search?q=CyberBrick)
+  Official hardware kits and accessories.
+
+- [MakerWorld — Build-A-Droid by Neebick](https://makerworld.com/en/search/models?keyword=Build-A-Droid)
+  Original 3D models and assembly documentation.
+
+- [La Bestia 3D](https://labestia3d.com)
+  Our own build documentation and experiments.
+  
 ---
 
 **La Bestia 3D — Alicante, Spain**
