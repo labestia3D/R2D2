@@ -76,7 +76,9 @@ The H2D has started printing the main black dome body. With more than 900 layers
 
 ### 📸 Printing in Progress
 
-A screenshot of our Bambu Lab H2D printing Plate 03 will be added here.
+![Plate 03 - Black Dome Body](Photos/002-black-dome-printing.png)
+
+*Plate 03 — Black dome body printed in Black PLA on the Bambu Lab H2D. Estimated print time: 10 hours, 2 minutes and 49 seconds. Total: 926 layers.*
 
 ### 🔧 Next Steps
 
