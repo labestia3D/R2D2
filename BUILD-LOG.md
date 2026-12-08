@@ -48,13 +48,49 @@ The first golden dome components are being printed on our Bambu Lab H2D. This ma
 
 ---
 
-## 🔜 Coming Next
 
-### Build Log #002 — The Dome Takes Shape
 
-Our next update will cover the completed dome components, print quality and the first assembly tests.
+## 📸 Build Log #002 — Gold Completed, Black Dome Underway!
+
+**Date:** December 8, 2026  
+**3D Printer:** Bambu Lab H2D — La Bestia 3D  
+**Project:** CyberBrick Build-A-Droid by Neebick
+
+Our black-and-gold R2D2 is starting to take shape!
+
+### 🟡 Plate 02 — Golden Dome Panels
+
+**Material:** Bambu PLA Silk+ Gold  
+**Status:** ✅ Printing completed
+
+Our first golden dome components have successfully finished printing! The metallic gold will give this R2D2 its own distinctive La Bestia 3D appearance.
+
+### ⚫ Plate 03 — Black Dome Body
+
+**Material:** Black PLA  
+**Status:** 🟢 Printing in progress  
+**Estimated print duration:** 10 hours, 2 minutes and 49 seconds  
+**Progress at documentation:** 2% — Layer 3 of 926
+
+The H2D has started printing the main black dome body. With more than 900 layers ahead, this is our longest print so far in the project.
+
+### 📸 Printing in Progress
+
+A screenshot of our Bambu Lab H2D printing Plate 03 will be added here.
+
+### 🔧 Next Steps
+
+- Inspect the completed golden dome panels.
+- Complete the black dome body print.
+- Check the fit between the golden and black components.
+- Begin the first mechanical assembly.
+- Document the results with photographs.
+
+**Build status:** Golden panels completed — black dome body printing.
 
 ---
+  
+  
 
 ## 🔗 Project Navigation
 
