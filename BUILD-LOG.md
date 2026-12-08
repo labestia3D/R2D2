@@ -35,8 +35,8 @@ Our R2D2 adventure has officially begun!
 
 The first golden dome components are being printed on our Bambu Lab H2D. This marks the beginning of our journey to bring this little astromech droid to life.
 
-![First golden prints](Photos/001-first-golden-prints.png)
-  
+![First golden prints](Photos/001-golden-dome-printing.png)
+
 *The first golden components taking shape at La Bestia 3D.*
 
 ### 📝 Build Notes
